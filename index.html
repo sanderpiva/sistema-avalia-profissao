@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sistema-Avalia-Profissão</title>
+</head>
+<body>
+    <h1>Formulario avaliativo</h1>
+
+    <form id="form-avaliacao" action="#">
+        <table>
+            <tr>
+                <td>1 - ONDE EU PRECISO ESTAR NO DIA A DIA?</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q1" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Preciso ficar perto de casa, por causa da familia</option>
+                        <option value="2">Consigo ficar em minha cidade, mas se for remoto tambem serve</option>
+                        <option value="3">Consigo viajar todo dia para cidade vizinha se o salario compensar</option>
+                        <option value="4">Ainda não sei</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2 - CUIDADO COM FAMILIAR</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q2" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Preciso estar em casa em horarios fixos, para cuidar de um familiar</option>
+                        <option value="2">Esse familiar esta bem e consegue ficar sozinho a maior parte do dia</option>
+                        <option value="3">Consigo pagar alguem para cuidar dele se eu ganhar mais</option>
+                        <option value="4">Ainda não sei</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>3 - DINHEIRO AGORA - CURTO PRAZO</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q3" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Preciso de salario fixo todo mes, mesmo que nao seja alto</option>
+                        <option value="2">Prefiro ganhar menos no comeco, mas com chance de subir rapido</option>
+                        <option value="3">Preciso de salario mais alto ja, mesmo que seja instavel</option>
+                        <option value="4">Ainda não sei</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>4 - ESTABILIDADE</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q4" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Prefiro estabilidade de 1 ano, mesmo ganhando menos, para organizar minha vida</option>
+                        <option value="2">Aceito trocar de empresa / projeto a cada 6 meses se for para crescer</option>
+                        <option value="3">Gosto de projetos, mesmo sendo algo temporário</option>
+                        <option value="4">Ainda não sei</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>5 - ONDE ESTAO AS VAGAS REAIS HOJE?</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q5" required>
+                        <option value="">Selecione</option>
+                        <option value="1">A vaga na escola em minha cidade é real, pacote limpo</option>
+                        <option value="2">A vaga do meu colega é local mesmo, sem viagem</option>
+                        <option value="3">A vaga do meu colega é remota, consigo trabalhar de casa</option>
+                        <option value="4">Nenhuma das duas esta confirmada ainda</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>6 - O QUE EU GOSTO DE FAZER TODO DIA?</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q6" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Gosto de ensinar, explicar, ter contato com aluno</option>
+                        <option value="2">Gosto de ficar no computador, codar, resolver bug</option>
+                        <option value="3">Gosto dos dois, depende do dia</option>
+                        <option value="4">Ainda não sei</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>7 - CRESCIMENTO EM 2 ANOS</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q7" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Quero ficar perto de casa, ter renda fixa e talvez dar aula + freela de dev por fora</option>
+                        <option value="2">Quero crescer como dev / infra e depois ganhar mais fora daqui</option>
+                        <option value="3">Quero atuar como professor para nao ficar parado, enquanto tento dev</option>
+                        <option value="4">Ainda não sei</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>8 - HORARIO E CANSACO</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q8" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Prefiro horario fixo de escola perto de casa, depois estou livre</option>
+                        <option value="2">Prefiro horario flexivel, mesmo que as vezes trabalhe a noite</option>
+                        <option value="3">Aguento viajar todo dia + trabalhar + cuidar de familiar</option>
+                        <option value="4">Ainda não sei</option>
+        
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>9 - SE DER ERRADO, O QUE ACONTECE?</td>
+            </tr>
+            <tr>
+                <td>
+                    <select id="q9" required>
+                        <option value="">Selecione</option>
+                        <option value="1">Se eu tentar professor e nao gostar, consigo voltar para dev depois sem perder muito</option>
+                        <option value="2">Se eu tentar dev e nao der certo, ainda consigo tentar professor no 2o semestre ate final de ano</option>
+                        <option value="3">Se eu perder a chance de professor agora, perco a classificacao e isso não me preocupa muito</option>
+                        <option value="4">Ainda nao sei. Estou em duvida mesmo e nao consigo dizer qual plano B é melhor</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+
+        <button type="submit" id="btn-calcular">Enviar</button>
+        
+    </form>
+
+    <h2>Resultados</h2>
+    <div id="descricao-resultados"></div>
+
+    <footer>
+        Copyrights Sander Gustavo Piva
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

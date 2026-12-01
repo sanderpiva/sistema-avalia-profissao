@@ -1,0 +1,96 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    background-color: azure;
+}
+
+h1{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 50px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    margin: 0px;
+}
+
+#form-avaliacao{
+   background-color: rgb(184, 212, 212);
+   padding: 50px;
+   text-align: center;
+   
+}
+
+table{
+
+    text-align: left;
+    cursor: pointer;
+    margin: auto;
+   
+  
+}
+
+#btn-calcular{
+    padding: 15px;
+    cursor: pointer;
+    background-color: aquamarine;
+    border-radius: 8px;
+    
+}
+
+tr{
+    padding-bottom: 20px;
+    font-size: 14px;
+}
+
+h2{
+
+    background-color: darkgray;
+    padding: 30px;
+    text-align: center;
+    margin: 0px;
+    
+}
+
+#descricao-resultados {
+
+    background-color:   darkgray;
+    padding: 20px;
+    height: 30vh;
+    text-align: center;
+}
+
+
+footer {
+    margin: auto;
+    margin-top: 0px;
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    
+}
+
+select{
+    cursor: pointer;
+    margin-bottom: 30px;
+    max-width: 300px;
+    padding:12px;
+}
+
+@media screen and (max-width: 418px){
+
+    td{
+        font-size:10px;
+    }
+
+    select{
+        cursor: pointer;
+        margin-bottom: 30px;
+        max-width: 200px;
+    }
+}
