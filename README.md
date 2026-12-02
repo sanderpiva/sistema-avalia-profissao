@@ -79,7 +79,14 @@ As regras de pontuação estão implementadas em `script.js`.
 Os arquivos `tentativa1.js` e `tentativa2.js` são versões de desenvolvimento anteriores
 e não são carregados pelo `index.html`. A aplicação ativa utiliza somente `script.js`.
 
-## Autor
+## Fotos do sistema em operação
 
+<img width="1366" height="699" alt="1" src="img/1.jpg" />
+
+<img width="1366" height="727" alt="2" src="img/2.jpg" />
+
+<img width="1366" height="725" alt="3" src="img/3.jpg" />
+
+## Autor
 Sander Gustavo Piva
 
